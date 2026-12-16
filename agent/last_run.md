@@ -1,8 +1,8 @@
-# Auto-update run - 2026-12-15
+# Auto-update run - 2026-12-16
 
 - Scripts checked: **152**
 - Broken sources: **4** (Get-EntraConditionalAccessPolicies.ps1, Get-IntuneDeviceCategories.ps1, Get-IntuneEnrollmentFailures.ps1, Get-InstalledDriverInventory.ps1)
-- Changed sources: **0**
+- Changed sources: **40** (Get-InstalledSoftwareInventory.ps1, Get-RecentSystemErrors.ps1, Get-NetworkAdapterInfo.ps1, Get-HotfixInventory.ps1, Get-BitLockerStatus.ps1, Get-FirewallProfileStatus.ps1, Get-EntraLicenseAssignmentReport.ps1, Get-EntraRiskyUsers.ps1, Get-IntuneCompliancePolicies.ps1, Get-IntuneAutopilotDevices.ps1, Get-IntuneWindowsUpdateRings.ps1, Get-IntuneDetectedApps.ps1, Get-ADStaleComputers.ps1, Get-ADGPOInventory.ps1, Get-ADFSMORoles.ps1, Get-ADOUStructure.ps1, Get-WindowsFeatureInventory.ps1, Get-LocalVolumeHealth.ps1, Get-ScheduledTaskHealth.ps1, Get-DnsServerZones.ps1, Get-MailboxSizeReport.ps1, Get-MailboxForwardingReport.ps1, Get-SharedMailboxInventory.ps1, Get-MailboxPermissionReport.ps1, Get-TransportRuleInventory.ps1, Get-MailboxAutoReplyReport.ps1, Get-MobileDeviceReport.ps1, Get-AcceptedDomainsReport.ps1, Get-MessageTraceReport.ps1, Get-CalendarPermissionReport.ps1, Get-AntiPhishPolicyReport.ps1, Get-PowerPlanStatus.ps1, Get-MappedDriveReport.ps1, Get-EnvironmentVariables.ps1, Get-DiskSmartHealth.ps1, Get-EntraSignInReport.ps1, Get-EntraGroupOwnersReport.ps1, Get-EntraLicensedUserReport.ps1, Get-EntraDeletedUsers.ps1, Get-ADFineGrainedPasswordPolicies.ps1)
 - Regenerated scripts: **0**
 
 _Regeneration runs only when OPENROUTER_API_KEY is configured (free models: minimax/minimax-m2.5:free, moonshotai/kimi-k2.6:free); otherwise this is a report-only run that flags drift._
