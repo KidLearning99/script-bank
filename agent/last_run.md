@@ -1,8 +1,8 @@
-# Auto-update run - 2026-12-16
+# Auto-update run - 2026-12-17
 
 - Scripts checked: **152**
 - Broken sources: **4** (Get-EntraConditionalAccessPolicies.ps1, Get-IntuneDeviceCategories.ps1, Get-IntuneEnrollmentFailures.ps1, Get-InstalledDriverInventory.ps1)
-- Changed sources: **50** (Get-SystemDiagnostics.ps1, Get-TopCpuProcesses.ps1, Get-LocalAdminMembers.ps1, Get-PendingRebootStatus.ps1, Get-ScheduledTaskInventory.ps1, Get-DnsClientCache.ps1, Get-EntraInactiveUsers.ps1, Get-EntraMFAStatus.ps1, Get-EntraAppCredentialExpiry.ps1, Get-EntraGuestUsers.ps1, Get-EntraPrivilegedRoleMembers.ps1, Get-EntraGroupInventory.ps1, Get-EntraStaleDevices.ps1, Get-EntraServicePrincipalInventory.ps1, Get-EntraUsersWithoutManager.ps1, Get-EntraNamedLocations.ps1, Get-IntuneNonCompliantDevices.ps1, Get-IntuneConfigurationProfiles.ps1, Get-IntuneAppInstallStatus.ps1, Get-IntuneAppProtectionPolicies.ps1, Get-ADAccountLockoutReport.ps1, Get-ADPasswordExpiryReport.ps1, Get-ADPrivilegedGroupMembers.ps1, Get-ADGroupInventory.ps1, Get-CertificateExpiryReport.ps1, Get-SharedFolderInventory.ps1, Get-OpenPortsReport.ps1, Get-ServerPerformanceSnapshot.ps1, Get-ServerTimeSyncStatus.ps1, Get-DhcpScopeReport.ps1, Get-DistributionGroupInventory.ps1, Get-RoleGroupMembers.ps1, check_server_health.sh, Get-QuarantineMessages.ps1, Get-UnifiedGroupReport.ps1, Get-SendAsPermissionReport.ps1, Get-RetentionPolicyReport.ps1, Get-MailConnectorReport.ps1, Get-DkimStatusReport.ps1, Get-CASMailboxProtocolReport.ps1, Get-PrinterInventory.ps1, Get-EntraDirectoryAuditReport.ps1, Get-IntuneRoleAssignments.ps1, Get-ADDomainControllers.ps1, Get-ADReplicationSubnets.ps1, Get-ADServiceAccounts.ps1, Get-LocalUserInventory.ps1, Get-SmbSessionReport.ps1, Get-NetworkRouteTable.ps1, Get-HyperVVMInventory.ps1)
+- Changed sources: **0**
 - Regenerated scripts: **0**
 
 _Regeneration runs only when OPENROUTER_API_KEY is configured (free models: minimax/minimax-m2.5:free, moonshotai/kimi-k2.6:free); otherwise this is a report-only run that flags drift._
